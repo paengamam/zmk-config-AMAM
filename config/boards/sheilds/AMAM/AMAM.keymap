@@ -1,0 +1,29 @@
+#include <behaviors.dtsi>
+#include <dt-bindings/zmk/keys.h>
+#include <dt-bindings/zmk/bt.h>
+
+/ {
+    keymap {
+        compatible = "zmk,keymap";
+
+        /* Default typing layer */
+        default_layer {
+            bindings = <
+                &bootloader   &kp W    &kp E    &kp R    &kp T    &kp Y
+                &kp A    &kp S    &kp D    &kp F    &kp G    &kp H
+                &kp Z    &kp X    &kp C    &kp V    &kp B    &kp N
+                &kp LCTRL &kp LGUI &kp LALT &kp SPACE &kp ENTER &kp ESC
+            >;
+        };
+
+        /* Bluetooth control layer */
+        bt_layer {
+            bindings = <
+                &none      &none      &none  &none     &none      &none
+                &none      &none      &bt BT_CLR   &none     &none      &none
+                &bt BT_SEL 0 &bt BT_SEL 1 &bt BT_SEL 2 &none &none      &none
+                &none      &none      &none         &none    &none      &none
+            >;
+        };
+    };
+};

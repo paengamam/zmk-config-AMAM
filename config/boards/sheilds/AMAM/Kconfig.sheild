@@ -1,0 +1,2 @@
+config SHIELD_AMAM
+def_bool $(sheilds_list_contains, AMAM)
